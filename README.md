@@ -2,7 +2,7 @@
 
 > **Research Focus:** U.S.–Philippines defense infrastructure investment, military access, and strategic priorities
 >
-> [Executive Brief Report](Executive-Report.tex)
+> 
 
 - **Data as of:** October 2026 · **Analysis period:** FY2016–FY2023
 
