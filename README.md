@@ -1,6 +1,8 @@
 # U.S Defense Infrastructure Investment in the Philippines (2016 - 2023)
 
 > **Research Focus:** U.S.–Philippines defense infrastructure investment, military access, and strategic priorities
+>
+> [Executive Brief Report](Executive-Report.tex)
 
 - **Data as of:** October 2026 · **Analysis period:** FY2016–FY2023
 
@@ -31,7 +33,9 @@ The dataset distinguishes program milestones, site allocations, and individual p
 
 Power BI dashboard: [U.S Defense on Philippines](https://github.com/WatchTheory/us-defense-investment/blob/main/U.S%20Defence%20on%20Philippines.pbix)
 
-## Background 
+
+
+## Background
 
 The Enhanced Defense Cooperation Agreement (EDCA) provides a framework for U.S. military access to agreed Philippine defense facilities. Infrastructure associated with these sites includes runway improvements,fuel storage, warehouses, and command-and-control facilities.[3](#Source-Methodology)
 
@@ -48,7 +52,7 @@ This project examines those distinctions to make reported investments easier to 
 
 ## Recommendation
 
-- No recommendation 
+- No recommendation
 
 ## Conclusion
 
@@ -125,7 +129,7 @@ The published geographic dataset includes amounts for five locations. Missing fu
 | Total Invested (In USD) | Reported site-level investment amount, when available |
 | Distance to Taiwan      | Estimated distance to Taiwan                          |
 
-## Tools 
+## Tools
 
 | Tool             | Reason                                                        |
 | ---------------- | ------------------------------------------------------------- |
