@@ -27,6 +27,8 @@ This ongoing project examines publicly reported U.S. defense infrastructure inve
 
 The dataset distinguishes program milestones, site allocations, and individual projects to reduce double counting. Current funding records cover 2016–2023. 
 
+View Executive Report pdf file for the full briefing 
+
 ## Screenshot
 
 ![US-defense-dashboard.jpg](./US-defense-dashboard.jpg)
