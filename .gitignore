@@ -40,3 +40,8 @@ _draft/
 *.toc
 *.vrb
 *.xdv
+.aux
+.fls
+.log
+.out
+.gz
