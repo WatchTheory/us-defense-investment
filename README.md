@@ -33,9 +33,9 @@ View Executive Report pdf file for the full briefing.
 
 ![US-defense-dashboard.jpg](./US-defense-dashboard.jpg)
 
-Power BI dashboard: [U.S Defense on Philippines](https://github.com/WatchTheory/us-defense-investment/blob/main/U.S%20Defence%20on%20Philippines.pbix)
+**Power BI dashboard:** [U.S Defense on Philippines](https://github.com/WatchTheory/us-defense-investment/blob/main/U.S%20Defence%20on%20Philippines.pbix)
 
-Executive Briefing : [PDF File](https://github.com/WatchTheory/us-defense-investment/blob/main/Executive-Report.pdf)
+**Executive Briefing:** [PDF File](https://github.com/WatchTheory/us-defense-investment/blob/main/Executive-Report.pdf)
 
 ## Background
 
