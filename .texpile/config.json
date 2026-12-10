@@ -1,4 +1,7 @@
 {
 	"v": 1,
-	"main": "Executive-Report.tex"
+	"main": "Executive-Report.tex",
+	"latex": {
+		"command": "latexmk -cd -lualatex -interaction=nonstopmode -file-line-error -synctex=1 -output-directory=output {main}"
+	}
 }
